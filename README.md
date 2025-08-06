@@ -1,4 +1,5 @@
 ảnh trước và sau khi swap :
+
 <img width="614" height="614" alt="image" src="https://github.com/user-attachments/assets/95484efb-e52a-4aa0-ada2-887752a247c8" />
 
 <img width="613" height="610" alt="image" src="https://github.com/user-attachments/assets/efaea881-cab6-48dd-a7b2-d20064af590d" />
